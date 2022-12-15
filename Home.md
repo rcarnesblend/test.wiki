@@ -14,14 +14,12 @@ $$$$
 
 START_HERE 
 ```
-Hello, %s
+Hello %s,
+I thought you might need:
 
+- This Text
+- That Text
 
-
-I thought you might
-
-Need
-
-This Text
+Thanks, and %s!
 ```
 END_HERE
